@@ -4,11 +4,11 @@
  *
  * @see https://github.com/beeyev/disposable-email-filter-php
  *
- * File updated at: 2026-12-31 18:46:23 (UTC)
+ * File updated at: 2027-01-01 18:52:16 (UTC)
  */
 return [
     'updated_at' => DateTimeImmutable::__set_state([
-        'date' => '2026-12-31 18:46:23.124799',
+        'date' => '2027-01-01 18:52:16.499830',
         'timezone_type' => 3,
         'timezone' => 'UTC',
     ]),
@@ -889,6 +889,7 @@ return [
         '4fou.com' => true,
         '4free.li' => true,
         '4freemail.org' => true,
+        '4frha.anonbox.net' => true,
         '4funpedia.com' => true,
         '4gei7vonq5buvdvsd8y.cf' => true,
         '4gei7vonq5buvdvsd8y.ga' => true,
@@ -18914,7 +18915,6 @@ return [
         'dunewise.bond' => true,
         'dunewise.cyou' => true,
         'dunhamsports.com' => true,
-        'dunhila.online' => true,
         'dunia-maya.net' => true,
         'duniakeliling.com' => true,
         'duniavpn.email' => true,
@@ -18966,6 +18966,7 @@ return [
         'duskwave.bond' => true,
         'duskyard.cyou' => true,
         'dusnedesigns.ml' => true,
+        'duspite.com' => true,
         'dusrui.com' => true,
         'dust.marksypark.com' => true,
         'dustinry.com' => true,
@@ -20091,7 +20092,6 @@ return [
         'elite-seo-marketing.com' => true,
         'elite.gold.edu.pl' => true,
         'elite12.mygbiz.com' => true,
-        'elite21miners.site' => true,
         'eliteavangers.pl' => true,
         'eliteesig.org' => true,
         'eliteevolutionrealestate.com' => true,
@@ -28011,7 +28011,6 @@ return [
         'hayalhost.com' => true,
         'hayastana.com' => true,
         'haydoo.com' => true,
-        'haynes.ddns.net' => true,
         'hayriafaturrahman.art' => true,
         'hays.ml' => true,
         'haysantiago.com' => true,
@@ -40040,6 +40039,7 @@ return [
         'mellieswelding.com' => true,
         'mellowharbor.cyou' => true,
         'mellymoo.com' => true,
+        'melodyapp.click' => true,
         'melodysouvenir.com' => true,
         'meloman.in' => true,
         'melonic.store' => true,
@@ -44633,7 +44633,6 @@ return [
         'nutcc.nut.cc' => true,
         'nutpa.net' => true,
         'nutrice.xyz' => true,
-        'nutrijoayo.com' => true,
         'nutritiondrill.com' => true,
         'nutritionreporter.com' => true,
         'nutritionxtreme.com' => true,
@@ -48135,7 +48134,6 @@ return [
         'podkarczowka.pl' => true,
         'podlogi.net' => true,
         'podmozon.ru' => true,
-        'podpiski24.online' => true,
         'poegal.ru' => true,
         'poehali-otdihat.ru' => true,
         'poemment.com' => true,
@@ -57548,7 +57546,6 @@ return [
         'superstachel.de' => true,
         'superth.in' => true,
         'superti4r.dev' => true,
-        'supertopup.my.id' => true,
         'supervk.net' => true,
         'superxmr.org' => true,
         'superyp.com' => true,
@@ -66235,7 +66232,6 @@ return [
         'wxf07.shop' => true,
         'wxhp.hair' => true,
         'wxmail263.com' => true,
-        'wxnkf.anonbox.net' => true,
         'wxnw.net' => true,
         'wxsuper.com' => true,
         'wxxu.hair' => true,
@@ -69002,7 +68998,6 @@ return [
         'zoomintens.com' => true,
         'zoomisme.io' => true,
         'zoomku.pro' => true,
-        'zooms.pro' => true,
         'zoomx.cloudns.ph' => true,
         'zoonti.pl' => true,
         'zoozentrum.de' => true,
